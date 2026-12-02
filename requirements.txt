@@ -1,10 +1,12 @@
-Django==2.2.5
-django-filter==2.2.0
-django-health-check==3.11.0
-djangorestframework==3.10.3
-djangorestframework-simplejwt==4.3.0
-gunicorn==19.9.0
-Markdown==3.1.1
-PyJWT==1.7.1
-pytz==2019.2
-sqlparse==0.3.0
+# Generated from Pipfile.lock by pipenv requirements.
+-i https://pypi.org/simple
+asgiref==3.13.0; python_version >= '3.11'
+django==5.2.19; python_version >= '3.10'
+django-filter==26.2; python_version >= '3.11'
+django-health-check==3.20.1; python_version >= '3.10'
+djangorestframework==3.18.3; python_version >= '3.10'
+djangorestframework-simplejwt==5.5.1; python_version >= '3.9'
+gunicorn==27.0.1; python_version >= '3.10'
+markdown==3.11.4; python_version >= '3.11'
+pyjwt==2.15.1; python_version >= '3.9'
+sqlparse==0.6.1; python_version >= '3.10'
