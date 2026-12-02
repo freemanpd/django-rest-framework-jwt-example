@@ -6,5 +6,5 @@ from .serializers import MovieSerializer
 
 # Viewset
 class MovieViewSet(viewsets.ModelViewSet):
-    queryset = Movie.objects.all()
+    queryset = Movie.objects.order_by("pk")
     serializer_class = MovieSerializer

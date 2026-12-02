@@ -1,7 +1,7 @@
 from rest_framework import serializers
-from api.api import Movie
+from .models import Movie
 
 class MovieSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Movie 
+        model = Movie
         fields = "__all__"
